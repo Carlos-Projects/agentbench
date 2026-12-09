@@ -6,7 +6,7 @@ pydantic>=2.13.4
 jinja2>=3.0.0
 numpy>=1.24.0
 plotly>=6.7.0
-mcp-taxonomy>=0.1.0
+mcp-taxonomy>=0.2.0
 pyyaml>=6.0
 
 # Dev
